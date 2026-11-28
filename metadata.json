@@ -1,0 +1,10 @@
+{
+  "name": "Project Ultron",
+  "description": "Voice-to-voice conversational AI console embodying Ultron with push-to-talk speech transcription, persona reasoning, neural voice synthesis, and real-time acoustic pulse visualization.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
